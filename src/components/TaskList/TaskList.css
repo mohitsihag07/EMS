@@ -1,0 +1,12 @@
+.task-cards-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 40px;
+  box-sizing: border-box;
+ 
+  
+  border-radius: 7px;
+}

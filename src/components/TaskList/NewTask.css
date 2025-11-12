@@ -1,0 +1,135 @@
+/* ===== Container ===== */
+.new-task-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 0; /* 🚫 Removed extra padding that caused white gap */
+  background-color: transparent; /* 🚫 Removed white background */
+  margin: 0;
+}
+
+/* ===== Card Wrapper ===== */
+.new-task-card-item {
+  width: 320px;
+  min-height: 300px;
+  border-radius: 16px;
+  color: #fff;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.new-task-card-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* ===== Header (priority + date) ===== */
+.new-task-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.new-task-priority {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+/* Priority color levels */
+.new-task-priority.high {
+  background-color: #b91c1c; /* Red */
+}
+
+.new-task-priority.medium {
+  background-color: #eab308; /* Amber */
+}
+
+.new-task-priority.low {
+  background-color: #15803d; /* Green */
+}
+
+.new-task-date {
+  font-size: 0.85rem;
+  opacity: 0.9;
+}
+
+/* ===== Card body ===== */
+.new-task-card-body {
+  margin-top: 20px;
+}
+
+.new-task-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.new-task-description {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  opacity: 0.95;
+}
+
+/* ===== Accept Button ===== */
+.new-task-action {
+  margin-top: 24px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.btn-accept {
+  background-color: #16a34a; /* Green */
+  color: #fff;
+  font-size: 0.95rem;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.3s ease;
+}
+
+.btn-accept:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* ===== Color Variants ===== */
+.new-task-card-item.blue {
+  background: linear-gradient(180deg, #60a5fa, #93c5fd);
+}
+
+.new-task-card-item.red {
+  background: linear-gradient(180deg, #fb6d6d, #ffb1b1);
+}
+
+.new-task-card-item.green {
+  background: linear-gradient(180deg, #6ee7b7, #34d399);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .new-task-container {
+    padding: 20px;
+  }
+
+  .new-task-card-item {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .new-task-title {
+    font-size: 1.2rem;
+  }
+
+  .btn-accept {
+    width: 100%;
+    text-align: center;
+  }
+}

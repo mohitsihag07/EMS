@@ -1,0 +1,141 @@
+/* ===== Container ===== */
+.failed-task-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 0; /* 🚫 Removed extra padding that caused white gap */
+  background-color: transparent; /* 🚫 Removed white background */
+  margin: 0;
+}
+
+/* ===== Card Wrapper ===== */
+.failed-task-card-item {
+  width: 320px;
+  min-height: 300px;
+  border-radius: 16px;
+  color: #fff;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.failed-task-card-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* ===== Header (priority + date) ===== */
+.failed-task-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.failed-task-priority {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+/* Priority color levels */
+.failed-task-priority.high {
+  background-color: #b91c1c; /* Red */
+}
+
+.failed-task-priority.medium {
+  background-color: #eab308; /* Amber */
+}
+
+.failed-task-priority.low {
+  background-color: #15803d; /* Green */
+}
+
+.failed-task-date {
+  font-size: 0.85rem;
+  opacity: 0.9;
+}
+
+/* ===== Card body ===== */
+.failed-task-card-body {
+  margin-top: 20px;
+}
+
+.failed-task-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.failed-task-description {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  opacity: 0.95;
+}
+
+/* ===== Retry Button ===== */
+.failed-task-action {
+  margin-top: 24px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.btn-retry {
+  background-color: #facc15; /* Yellow */
+  color: #000;
+  font-size: 0.95rem;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  text-align: center;
+  transition: transform 0.2s ease, opacity 0.3s ease;
+}
+
+.btn-retry:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* ===== Color Variants ===== */
+.failed-task-card-item.yellow {
+  background: linear-gradient(180deg, #facc15, #fde047);
+}
+
+.failed-task-card-item.red {
+  background: linear-gradient(180deg, #fb6d6d, #ffb1b1);
+}
+
+.failed-task-card-item.green {
+  background: linear-gradient(180deg, #6ee7b7, #34d399);
+}
+
+.failed-task-card-item.blue {
+  background: linear-gradient(180deg, #60a5fa, #93c5fd);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .failed-task-container {
+    padding: 20px;
+  }
+
+  .failed-task-card-item {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .failed-task-title {
+    font-size: 1.2rem;
+  }
+
+  .btn-retry {
+    width: 100%;
+    text-align: center;
+  }
+}

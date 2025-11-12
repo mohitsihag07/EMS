@@ -1,0 +1,11 @@
+/* ===== Employee Dashboard Background ===== */
+.employee-dashboard {
+  background-color: #181818;
+  min-height: 100vh; /* ensures full screen height */
+  width: 100%;
+}
+
+.dashboard-content {
+     background-color: #2c2a2a;
+     border-radius: 10px;
+}
